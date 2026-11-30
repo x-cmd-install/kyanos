@@ -34,6 +34,7 @@ Total: **902,189** lines of code across **270** files in the top 5 languages.
 
 - **Latest**: `v1.6.0` (2026-06-10)
 - **Last commit**: 2026-06-16
+- **Assets in release**: 3
 
 ## Popularity
 
@@ -47,12 +48,20 @@ Total: **902,189** lines of code across **270** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 1 | 3 | 6 | 0 | 1 | 4 |
-| 360d | 2025-12-04 | 1 | 7 | 13 | 0 | 2 | 17 |
-| last720d | 2024-12-09 | 7 | 87 | 20 | 63 | 11 | 165 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-03 | 1 | 3 | 6 | 0 | 1 | 4 |
+| 360d | 2025-12-05 | 1 | 7 | 13 | 0 | 2 | 17 |
+| last720d | 2024-12-10 | 7 | 85 | 20 | 61 | 11 | 163 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [checksums.txt](https://github.com/hengyoush/kyanos/releases/download/v1.6.0/checksums.txt) | 196 B | `other` |
+| [kyanos_1.6.0_linux_amd64.tar.gz](https://github.com/hengyoush/kyanos/releases/download/v1.6.0/kyanos_1.6.0_linux_amd64.tar.gz) | 13.2 MiB | `native/linux/x64` |
+| [kyanos_1.6.0_linux_arm64.tar.gz](https://github.com/hengyoush/kyanos/releases/download/v1.6.0/kyanos_1.6.0_linux_arm64.tar.gz) | 10.5 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for kyanos lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:36:51Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:34:12Z._
