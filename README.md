@@ -38,7 +38,7 @@ Total: **902,189** lines of code across **270** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,088 · **Forks**: 234 · **Open issues**: 103 · **Contributors**: 11
+- **Stars**: 5,087 · **Forks**: 234 · **Open issues**: 103 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **902,189** lines of code across **270** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 360d | 2025-12-22 | 1 | 7 | 13 | 0 | 2 | 17 |
-| last720d | 2024-12-27 | 5 | 54 | 20 | 35 | 11 | 103 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 5 | 0 | 1 | 0 |
+| 360d | 2025-12-23 | 1 | 7 | 13 | 0 | 2 | 17 |
+| last720d | 2024-12-28 | 5 | 54 | 20 | 35 | 11 | 101 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for kyanos lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:22:00Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:20:04Z._
